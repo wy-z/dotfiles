@@ -1,15 +1,6 @@
 {
   "version": 3,
   "skills": {
-    "ccc": {
-      "source": "cocoindex-io/cocoindex-code",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cocoindex-io/cocoindex-code.git",
-      "skillPath": "skills/ccc/SKILL.md",
-      "skillFolderHash": "50ad3c66169f934578f65e147e4d14e735c2988f",
-      "installedAt": "2026-08-20T10:05:09.581Z",
-      "updatedAt": "2026-08-20T10:05:09.581Z"
-    },
     "context7-cli": {
       "source": "upstash/context7",
       "sourceType": "github",
@@ -29,11 +20,13 @@
     "codex",
     "cursor",
     "droid",
+    "fx",
     "gemini-cli",
     "github-copilot",
     "kilo",
     "kimi-code-cli",
     "opencode",
+    "pi",
     "warp",
     "zed"
   ]
