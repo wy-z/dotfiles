@@ -5,9 +5,8 @@ tap "macos-fuse-t/cask", trusted: true
 tap "meta/fb", "https://github.com/meta/homebrew-fb.git"
 tap "mutagen-io/mutagen", trusted: true
 tap "oven-sh/bun", trusted: true
-tap "redpanda-data/tap"
 tap "runpod/runpodctl", trusted: true
-tap "xdevplatform/tap"
+tap "steipete/tap"
 # Simple, modern, secure file encryption
 brew "age"
 # Display directories as trees (with optional color/HTML output)
@@ -24,10 +23,6 @@ brew "caddy"
 brew "clang-format"
 # Statistics utility to count lines of code
 brew "cloc"
-# Open-source, cross-platform JavaScript runtime environment
-brew "node"
-# CLI tool for Cloudflare Workers
-brew "cloudflare-wrangler"
 # Cloudflare Tunnel client (formerly Argo Tunnel)
 brew "cloudflared"
 # Cross-platform make
@@ -110,6 +105,8 @@ brew "neovim"
 brew "neovide"
 # Control nvim processes using `nvr` command-line tool
 brew "neovim-remote"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
 # Development kit for the Java programming language
 brew "openjdk@17"
 # Multithreaded PNG optimizer written in Rust
@@ -164,6 +161,8 @@ brew "vips"
 brew "watchexec"
 # Internet file retriever
 brew "wget"
+# CLI tool for Cloudflare Workers
+brew "wrangler"
 # JavaScript package manager
 brew "yarn"
 # Process YAML, JSON, XML, CSV and properties documents from the CLI
@@ -182,12 +181,18 @@ brew "mutagen-io/mutagen/mutagen", trusted: true
 brew "oven-sh/bun/bun", trusted: true
 # runpodctl is a CLI tool to manage your GPU pods on RunPod.
 brew "runpod/runpodctl/runpodctl", trusted: true
+# Send and read iMessage / SMS from the terminal
+brew "steipete/tap/imsg", trusted: true
 # Command-line interface for 1Password
 cask "1password-cli"
 # Command-line tools for building and debugging Android apps
 cask "android-commandlinetools"
 # Android SDK component
 cask "android-platform-tools"
+# Memory training application
+cask "anki"
+# Agent orchestration platform
+cask "antigravity"
 # Tool to flash OS images to SD cards & USB drives
 cask "balenaetcher"
 # 3D creation suite
@@ -198,6 +203,8 @@ cask "codex"
 cask "consul"
 # Voice and text chat software
 cask "discord"
+# Dictionary and translator app
+cask "easydict"
 cask "font-hack-nerd-font"
 # LibFUSE implementation that doesn't use kernel extensions
 cask "macos-fuse-t/cask/fuse-t", trusted: true
@@ -217,8 +224,6 @@ cask "rustdesk"
 cask "tailscale-app"
 # Open-source code editor
 cask "visual-studio-code"
-# Auth-enabled curl-like CLI for the X API
-cask "xdevplatform/tap/xurl", trusted: true
 vscode "bierner.markdown-mermaid"
 vscode "ms-ceintl.vscode-language-pack-zh-hans"
 vscode "ms-vscode-remote.remote-ssh"
@@ -235,4 +240,3 @@ npm "cf"
 npm "clerk"
 npm "ctx7"
 npm "eas-cli"
-npm "oh-my-claude-sisyphus"
