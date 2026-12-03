@@ -2,10 +2,9 @@ tap "can1357/tap"
 tap "domt4/autoupdate", trusted: true
 tap "hashicorp/tap", trusted: true
 tap "macos-fuse-t/cask", trusted: true
-tap "meta/fb", "https://github.com/meta/homebrew-fb.git"
+tap "meta/fb", "https://github.com/meta/homebrew-fb.git", trusted: true
 tap "mutagen-io/mutagen", trusted: true
 tap "oven-sh/bun", trusted: true
-tap "runpod/runpodctl", trusted: true
 tap "steipete/tap"
 # Simple, modern, secure file encryption
 brew "age"
@@ -15,10 +14,6 @@ brew "tree"
 brew "ansible"
 # Improved shell history for zsh, bash, fish and nushell
 brew "atuin"
-# Linter and formatter to improve copywriting, correct spaces, words between CJK
-brew "autocorrect"
-# Powerful, enterprise-ready, open source web server with automatic HTTPS
-brew "caddy"
 # Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript
 brew "clang-format"
 # Statistics utility to count lines of code
@@ -47,8 +42,6 @@ brew "ffmpeg"
 brew "fish"
 # Plugin manager for the Fish shell
 brew "fisher"
-# Command-line tools for fly.io services
-brew "flyctl"
 # Command-line fuzzy finder written in Go
 brew "fzf"
 # Independent set of GDScript tools - parser, linter, formatter, and more
@@ -63,8 +56,6 @@ brew "gnu-sed"
 brew "gnupg"
 # Open source programming language to build simple/reliable/efficient software
 brew "go"
-# GO Simple Tunnel - a simple tunnel written in golang
-brew "gost"
 # Grammar Checker for Developers
 brew "harper"
 # Package compiler and linker metadata toolkit
@@ -77,16 +68,8 @@ brew "htop"
 brew "imagemagick"
 # Handy way to save and run project-specific commands
 brew "just"
-# Utility to create k3s clusters on any local or remote VM
-brew "k3sup"
-# Kubernetes CLI To Manage Your Clusters In Style!
-brew "k9s"
-# Kubernetes command-line interface
-brew "kubernetes-cli"
 # Fast and powerful Git hooks manager for any type of projects
 brew "lefthook"
-# Library to communicate with iOS devices natively
-brew "libimobiledevice"
 # Package manager for the Lua programming language
 brew "luarocks"
 # Keep your Mac's application settings in sync
@@ -121,8 +104,6 @@ brew "prettier"
 brew "protobuf"
 # Persistent key-value database, with built-in net interface
 brew "redis", restart_service: :changed
-# Pack repository contents into a single AI-friendly file
-brew "repomix"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Utility that provides fast incremental file transfer
@@ -145,14 +126,10 @@ brew "starship"
 brew "stylua"
 # Tools for market analysis
 brew "ta-lib"
-# User interface to the TELNET protocol
-brew "telnet"
 # Command-line interface to the freedesktop.org trashcan
 brew "trash-cli", link: true
 # Language for application scale JavaScript development
 brew "typescript"
-# Compress/expand executable files
-brew "upx"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
 # Image processing library
@@ -170,19 +147,17 @@ brew "yq"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
 # Coding agent with the IDE wired in
-brew "can1357/tap/omp", trusted: true
+brew "can1357/tap/omp", link: false, trusted: true
 # Consul
 brew "hashicorp/tap/consul", trusted: true
 # Nomad
 brew "hashicorp/tap/nomad", trusted: true
+# Companion server for automating iOS Simulators
+brew "meta/fb/idb-companion"
 # Fast file synchronization and network forwarding for remote development
 brew "mutagen-io/mutagen/mutagen", trusted: true
 # Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
 brew "oven-sh/bun/bun", trusted: true
-# runpodctl is a CLI tool to manage your GPU pods on RunPod.
-brew "runpod/runpodctl/runpodctl", trusted: true
-# Send and read iMessage / SMS from the terminal
-brew "steipete/tap/imsg", trusted: true
 # Command-line interface for 1Password
 cask "1password-cli"
 # Command-line tools for building and debugging Android apps
@@ -199,12 +174,11 @@ cask "balenaetcher"
 cask "blender"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
-# Tool for service discovery, monitoring and configuration
-cask "consul"
 # Voice and text chat software
 cask "discord"
 # Dictionary and translator app
 cask "easydict"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
 # LibFUSE implementation that doesn't use kernel extensions
 cask "macos-fuse-t/cask/fuse-t", trusted: true
