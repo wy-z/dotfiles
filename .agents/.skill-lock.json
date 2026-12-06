@@ -1,16 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "context7-cli": {
-      "source": "upstash/context7",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/upstash/context7.git",
-      "skillPath": "skills/context7-cli/SKILL.md",
-      "skillFolderHash": "5eab610de8c871f2b7fe252c5edf13daa2b07fb6",
-      "installedAt": "2026-08-20T10:06:20.596Z",
-      "updatedAt": "2026-09-04T11:46:31.131Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -29,5 +17,27 @@
     "pi",
     "warp",
     "zed"
-  ]
+  ],
+  "skills": {
+    "context7-cli": {
+      "installedAt": "2026-08-20T10:06:20.596Z",
+      "skillFolderHash": "5eab610de8c871f2b7fe252c5edf13daa2b07fb6",
+      "skillPath": "skills/context7-cli/SKILL.md",
+      "source": "upstash/context7",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/upstash/context7.git",
+      "updatedAt": "2026-09-04T11:46:31.131Z"
+    },
+    "ultracave": {
+      "commit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
+      "installedAt": "2026-12-06T15:22:01.659Z",
+      "skillFolderHash": "4046bb0979819379d3f8d052c229bb6ecc2951e6",
+      "skillPath": "skills/ultracave/SKILL.md",
+      "source": "JuliusBrussee/caveman",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
+      "updatedAt": "2026-12-06T15:22:01.659Z"
+    }
+  },
+  "version": 3
 }
