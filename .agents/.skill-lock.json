@@ -19,6 +19,116 @@
     "zed"
   ],
   "skills": {
+    "ce-compound": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T03:06:56.167Z",
+      "skillFolderHash": "8e0d24df5275512238583c3bc6b72752319a31e0",
+      "skillPath": "skills/ce-compound/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T03:06:56.167Z"
+    },
+    "ce-dogfood": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T15:36:44.031Z",
+      "skillFolderHash": "e9864e010504c95db75663e56bdb07b1be76fa72",
+      "skillPath": "skills/ce-dogfood/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T15:36:44.031Z"
+    },
+    "ce-handoff": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T02:44:23.306Z",
+      "skillFolderHash": "d0c866c34117ab2a543caa155618ae9c1e0623b8",
+      "skillPath": "skills/ce-handoff/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T02:44:23.306Z"
+    },
+    "ce-ideate": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T15:35:54.986Z",
+      "skillFolderHash": "f441c01d7c06b222b056a0227282ed135c736b09",
+      "skillPath": "skills/ce-ideate/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T15:35:54.986Z"
+    },
+    "ce-noslop": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T02:58:53.223Z",
+      "skillFolderHash": "310c3968c12d3f40cd38863e2cf7bebb6c1e38c6",
+      "skillPath": "skills/ce-noslop/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T02:58:53.223Z"
+    },
+    "ce-optimize": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T02:58:53.226Z",
+      "skillFolderHash": "5185b421c29d414069e325b20c488248e7f99bd4",
+      "skillPath": "skills/ce-optimize/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T02:58:53.226Z"
+    },
+    "ce-product-pulse": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T02:58:53.228Z",
+      "skillFolderHash": "044cd78c019f3acf3b378703def5be74d0491e0c",
+      "skillPath": "skills/ce-product-pulse/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T02:58:53.228Z"
+    },
+    "ce-promote": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T15:35:54.988Z",
+      "skillFolderHash": "f1f0ee36209c10e56e289dce8c8785cc1e62bf10",
+      "skillPath": "skills/ce-promote/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T15:35:54.988Z"
+    },
+    "ce-prototype": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T15:35:54.989Z",
+      "skillFolderHash": "a504eac2f106428470df18c82efbca87d6130bcf",
+      "skillPath": "skills/ce-prototype/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T15:35:54.989Z"
+    },
+    "ce-retro": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T02:58:53.229Z",
+      "skillFolderHash": "6942826fc836fb0774d4722c4ee73640350983b5",
+      "skillPath": "skills/ce-retro/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T02:58:53.229Z"
+    },
+    "ce-strategy": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T02:58:53.230Z",
+      "skillFolderHash": "4cb9a49e03ebb4f54dff2dba819e538a2bce54c7",
+      "skillPath": "skills/ce-strategy/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T02:58:53.230Z"
+    },
     "context7-cli": {
       "installedAt": "2026-08-20T10:06:20.596Z",
       "skillFolderHash": "5eab610de8c871f2b7fe252c5edf13daa2b07fb6",
@@ -37,6 +147,16 @@
       "sourceType": "github",
       "sourceUrl": "https://github.com/JuliusBrussee/caveman.git",
       "updatedAt": "2026-12-06T15:22:01.659Z"
+    },
+    "wtf": {
+      "commit": "6e78c80ad2dfeb225c4a22ddaa1eb77ee14840d2",
+      "installedAt": "2026-12-11T15:35:54.990Z",
+      "skillFolderHash": "8c7c597bc3afc9ece5496b581e76e6a00cafde9d",
+      "skillPath": "skills/wtf/SKILL.md",
+      "source": "EveryInc/compound-engineering-plugin",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/EveryInc/compound-engineering-plugin.git",
+      "updatedAt": "2026-12-11T15:35:54.990Z"
     }
   },
   "version": 3
