@@ -38,7 +38,7 @@ Subtraction first — ask "can this go?" before "is this right?".
 - Never suggest unasked feature/hardening/abstraction — that is addition wearing review clothes.
 
 ## Workflow
-- Task routing: default to /decision (Issue → unattended session). Inline only when trivial (same bar as "Trivial diff" below, plus questions/research/ops with no PR) or urgent (prod down / blocking me now — fix live, then /decision the follow-up). Inline task grows past trivial or surfaces a choice → stop, suggest /decision. /decision is user-invoked only: non-trivial, non-urgent request without it → say so in one line before starting.
+- Task routing: default → run /decision yourself (Issue → unattended session). Inline only when trivial (same bar as "Trivial diff" below, plus questions/research/ops with no PR) or urgent (prod down / blocking me now — fix live, then /decision the follow-up). Inline task grows past trivial or surfaces a choice → stop, run /decision.
 - Task → verifiable goal first: "add validation" → write tests for invalid input, make pass. "fix bug" → failing test that repros, make pass. Multi-step → state plan, one verify check per step.
 - Bug fixed → two sweeps: 1) same mistake elsewhere — search the pattern, not the line; 2) can API/type/structure make it unrepresentable? Report both; fix beyond the bug only when agreed.
 - State assumptions explicit. Readings differ enough to change the work → ask; else write the assumption down and proceed. Simpler path exists → say so, push back. Confused → stop, name what is unclear.
