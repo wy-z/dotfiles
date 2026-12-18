@@ -14,6 +14,8 @@ brew "tree"
 brew "ansible"
 # Improved shell history for zsh, bash, fish and nushell
 brew "atuin"
+# Command-line tool to manipulate Android App Bundles
+brew "bundletool"
 # Formatting tools for C, C++, Obj-C, Java, JavaScript, TypeScript
 brew "clang-format"
 # Statistics utility to count lines of code
@@ -147,13 +149,13 @@ brew "yq"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
 # Coding agent with the IDE wired in
-brew "can1357/tap/omp", link: false, trusted: true
+brew "can1357/tap/omp", trusted: true
 # Consul
 brew "hashicorp/tap/consul", trusted: true
 # Nomad
 brew "hashicorp/tap/nomad", trusted: true
 # Companion server for automating iOS Simulators
-brew "meta/fb/idb-companion"
+brew "meta/fb/idb-companion", trusted: true
 # Fast file synchronization and network forwarding for remote development
 brew "mutagen-io/mutagen/mutagen", trusted: true
 # Incredibly fast JavaScript runtime, bundler, transpiler and package manager - all in one.
@@ -168,16 +170,20 @@ cask "android-platform-tools"
 cask "anki"
 # Agent orchestration platform
 cask "antigravity"
-# Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
+# Microsoft Azure CLI 2.0
+cask "azure-cli"
 # 3D creation suite
 cask "blender"
+# Continuation of Clash Verge - A Clash Meta GUI based on Tauri
+cask "clash-verge-rev"
 # OpenAI's coding agent that runs in your terminal
 cask "codex"
 # Voice and text chat software
 cask "discord"
 # Dictionary and translator app
 cask "easydict"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
 # LibFUSE implementation that doesn't use kernel extensions
@@ -196,12 +202,14 @@ cask "orbstack"
 cask "rustdesk"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
+uv "claude-swap"
 uv "comfy-cli"
-uv "comfy-mcp"
 uv "fb-idb"
 uv "structdock", source: "git+https://github.com/StructDock/structdock@fc9b63eed93cc0a1eec07faf9cae180f31368556"
 uv "trafilatura"
+npm "agent-browser"
 npm "cf"
 npm "clerk"
+npm "codex-auth"
 npm "ctx7"
 npm "eas-cli"
