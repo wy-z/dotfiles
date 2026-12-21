@@ -193,13 +193,11 @@ cask "gcloud-cli"
 # Terminal emulator that uses platform-native UI and GPU acceleration
 cask "ghostty"
 # 2D and 3D game engine
-cask "godot"
+cask "godot", pin: true
 # Extensible coding agent for the terminal
 cask "grok-build"
 # Replacement for Docker Desktop
 cask "orbstack"
-# Open source virtual/remote desktop application
-cask "rustdesk"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
 uv "claude-swap"
@@ -207,9 +205,9 @@ uv "comfy-cli"
 uv "fb-idb"
 uv "structdock", source: "git+https://github.com/StructDock/structdock@fc9b63eed93cc0a1eec07faf9cae180f31368556"
 uv "trafilatura"
+npm "@loongphy/codex-auth"
 npm "agent-browser"
 npm "cf"
 npm "clerk"
-npm "codex-auth"
 npm "ctx7"
 npm "eas-cli"
