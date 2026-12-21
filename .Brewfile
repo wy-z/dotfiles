@@ -1,5 +1,4 @@
 tap "can1357/tap"
-tap "domt4/autoupdate", trusted: true
 tap "hashicorp/tap", trusted: true
 tap "macos-fuse-t/cask", trusted: true
 tap "meta/fb", "https://github.com/meta/homebrew-fb.git", trusted: true
@@ -201,7 +200,6 @@ cask "orbstack"
 # Mesh VPN based on WireGuard
 cask "tailscale-app"
 uv "claude-swap"
-uv "comfy-cli"
 uv "fb-idb"
 uv "structdock", source: "git+https://github.com/StructDock/structdock@fc9b63eed93cc0a1eec07faf9cae180f31368556"
 uv "trafilatura"
