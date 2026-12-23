@@ -1,11 +1,11 @@
 ---
 name: distill
-description: Use when the owner has settled what a product or game is, wants or refuses, or when a root page of rules (KERNEL.md, RULES.md, principles.md) is about to be written, changed, shortened or checked.
+description: Use when the owner has settled what a product or game is, wants or refuses, or when a root page of rules (PRINCIPLES.md, KERNEL.md, RULES.md) is about to be written, changed, shortened or checked.
 ---
 
 # Distill
 
-A root page lets an agent that saw none of the discussion choose as the owner would. It holds only what no stronger AI can decide for the owner: what they want, why, and what they refuse.
+A root page lets an agent that saw none of the discussion choose as the owner would. It holds only what no stronger AI can decide for the owner: what they want, why, and what they refuse. It is `PRINCIPLES.md` at the repository root by default; use another name where one fits the project better.
 
 The stronger the model, the better the page should work. A rule may limit **what** is chosen: that is the owner's judgment, and only they change it. A rule that limits **how** only holds a better agent back.
 
